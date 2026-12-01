@@ -44,7 +44,7 @@ If you are a admissions reviewer, recruiter, or collaborator and would like to s
 
 ## My Undergraduate Research at Purdue
 
-[**Pulse-Based Music Genre Classification | FLEX Lab**](##-my-undergraduate-research-at-purdue)
+[**Pulse-Based Music Genre Classification | FLEX Lab**](#-my-undergraduate-research-at-purdue)
 
 I built a pulse-based music genre classification, fabricating and using piezoelectric sensors to collect pulse data and utilizing machine-learning models to build up the classification
 
