@@ -26,6 +26,7 @@ B.S. Industrial Engineering; Minor in Statistics
 A classic 5-stage RISC-V processor using Logisim Evolution.
 
 - [Project](https://github.com/TerryTang0/rv32i-5stage-pipelined-cpu)
+
 **Tools:** Logisim Evolution, RISC-V Assembly, Venus, Python
 
 ## UC Berkeley Coursework
