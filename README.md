@@ -21,11 +21,7 @@ B.S. Industrial Engineering; Minor in Statistics
 
 ## Independent Project
 
-### RV32I 5-Stage Pipelined CPU — Microarchitecture Design and Verification
-
-A classic 5-stage RISC-V processor using Logisim Evolution.
-
-- [Project](https://github.com/TerryTang0/rv32i-5stage-pipelined-cpu)
+- [RV32I 5-Stage Pipelined CPU — Microarchitecture Design and Verification](https://github.com/TerryTang0/rv32i-5stage-pipelined-cpu)
 
 **Tools:** Logisim Evolution, RISC-V Assembly, Venus, Python
 
@@ -54,10 +50,6 @@ If you are a admissions reviewer, recruiter, or collaborator and would like to s
 
 ## My Undergraduate Research at Purdue
 
-**Pulse-Based Music Genre Classification | FLEX Lab**
-
-I built a pulse-based music genre classification, fabricating and using piezoelectric sensors to collect pulse data and utilizing machine-learning models to build up the classification
-
-- [Research Project](https://github.com/TerryTang0/piezoelectric-music-classifier)
+- [Pulse-Based Music Genre Classification | FLEX Lab](https://github.com/TerryTang0/piezoelectric-music-classifier)
 
 *The research is unpublished, so the repo keeps private. Contact me for access.*
