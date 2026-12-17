@@ -19,6 +19,15 @@ B.S. Industrial Engineering; Minor in Statistics
 - SystemVerilog
 - VLSI
 
+## Independent Project
+
+### RV32I 5-Stage Pipelined CPU — Microarchitecture Design and Verification
+
+A classic 5-stage RISC-V processor using Logisim Evolution.
+
+[Project](https://github.com/TerryTang0/rv32i-5stage-pipelined-cpu)
+**Tools:** Logisim Evolution, RISC-V Assembly, Venus, Python
+
 ## UC Berkeley Coursework
 
 To respect course academic-integrity policies, my repos containing UC Berkeley coursework are kept private.
@@ -50,4 +59,4 @@ I built a pulse-based music genre classification, fabricating and using piezoele
 
 - [Research Project](https://github.com/TerryTang0/piezoelectric-music-classifier)
 
-*The research repo is private; more details are available upon request.*
+*The research is unpublished, so the repo keeps private. Contact me for access.*
